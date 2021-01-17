@@ -1,4 +1,4 @@
 ### kaj je blub
-blub je ena ized ta najboljših programskih operm za vido konferenco na svetu.
-### naslov2
-### naslov3
+blub je ena izmed ta najboljših programskih oprem za video konferenco na svetu.
+### zakaj blub preko drugega
+blub ima ugodne cene, je lahko za uporabljati, ima vsaki mesec na novo narejeni vzgled za pestrost in raznolikost, posluša kaj si uporabniki želijo in omogoča deljenje datotek med uporabniki.
